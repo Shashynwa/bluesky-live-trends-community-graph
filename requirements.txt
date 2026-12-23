@@ -1,0 +1,10 @@
+websockets
+requests
+pandas
+numpy
+pyarrow
+scipy
+networkx
+scikit-learn
+vaderSentiment
+matplotlib
